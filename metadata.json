@@ -1,0 +1,6 @@
+{
+  "name": "PolicyMatch - Insurance Monthly Reconciliation",
+  "description": "Reconcile monthly insurance issuances and upcoming renewals between your records and insurance company Excel and PDF statements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
